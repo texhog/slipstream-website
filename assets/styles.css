@@ -216,3 +216,10 @@ form.f{display:grid;gap:18px;background:#fff;border:1px solid var(--line);border
 .pricebox .rows b{white-space:nowrap}.pricebox h3.sub{font-size:1.05rem;margin-top:6px}
 @media(min-width:900px) and (max-width:1020px){.nav{gap:18px}.nav a{font-size:.93rem}}
 .explainer{display:block;width:100%;max-width:900px;height:auto;aspect-ratio:16/9;margin:0 auto;border-radius:var(--r);border:1px solid var(--line);background:var(--cream)}
+/* Building blocks: the $9 plan first, each plan adding to the one above. In-person workshops highlighted. */
+.blocks{gap:30px}
+.blocks .b1 a,.blocks .b2 a,.blocks .b3 a,.blocks .b4 a{--w:100%}
+.blocks li{position:relative}
+.blocks li+li::before{content:"+";position:absolute;top:-29px;left:50%;transform:translateX(-50%);font-family:var(--head);font-weight:700;font-size:1.6rem;line-height:1;color:var(--grape2)}
+.blocks .inp{display:table;margin:8px auto 2px;font-style:normal;font-family:var(--head);font-weight:700;font-size:.78rem;letter-spacing:.09em;text-transform:uppercase;padding:5px 13px;border-radius:999px;background:var(--grape);color:#fff}
+.blocks .b4 .inp{background:var(--orange);color:var(--grape)}
