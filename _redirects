@@ -1,6 +1,6 @@
-# Pro pricing is served only to signed-in users who hold the pro role (Netlify Identity).
-# Everyone else gets the sign-in page.
-/pro/rates    /pro/rates/         200!  Role=pro
-/pro/rates    /pro/login/         401!
-/pro/rates/*  /pro/rates/:splat   200!  Role=pro
-/pro/rates/*  /pro/login/         401!
+# The pro pricing page is OPEN for now, at the owner's request.
+# To lock it again, restore the four rules below (remove the leading # on each).
+# /pro/rates    /pro/rates/         200!  Role=pro
+# /pro/rates    /pro/login/         401!
+# /pro/rates/*  /pro/rates/:splat   200!  Role=pro
+# /pro/rates/*  /pro/login/         401!
