@@ -208,3 +208,10 @@ form.f{display:grid;gap:18px;background:#fff;border:1px solid var(--line);border
 .blocks .b2 a{--w:88%;background:#E9DDF6;color:var(--grape)}
 .blocks .b1 a{--w:100%;background:#fff;color:var(--grape);border-color:var(--grape)}
 .blocks-note{text-align:center}
+/* Two ways to pay: membership or a one-time payment */
+.pay2{display:grid;gap:10px}
+.pay2 .btn{flex-direction:column;gap:2px;line-height:1.2;padding:10px 20px}
+.pay2 .btn small{font-family:var(--body);font-weight:500;font-size:.84rem;letter-spacing:0}
+.pricebox .btn-ghost{border-color:#fff;color:#fff}.pricebox .btn-ghost:hover{background:#fff;color:var(--grape)}
+.pricebox .rows b{white-space:nowrap}.pricebox h3.sub{font-size:1.05rem;margin-top:6px}
+@media(min-width:900px) and (max-width:1020px){.nav{gap:18px}.nav a{font-size:.93rem}}
