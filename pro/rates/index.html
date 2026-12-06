@@ -30,7 +30,6 @@
 <section class="page-hero"><div class="wrap stack">
 <p class="eyebrow">Pro Purchase Program</p><h1>Your pro pricing.</h1>
 <p class="lead">Thanks for the work you do out there. Here is what you pay.</p>
-<p id="signedin" class="fine" hidden>Signed in as <span id="who"></span>. <button class="linkbtn" type="button" id="signout">Sign out</button></p>
 <p class="fine">40% off plans and courses. Prices in CAD, plus applicable taxes. Plans are billed monthly for 36 months.</p>
 </div></section>
 <section style="padding-top:24px"><div class="wrap stack-lg">
@@ -38,6 +37,13 @@
 <div class="actions"><a class="btn btn-primary" href="/join/?interest=ridgeline&amp;rate=pro">Choose Ridgeline at the pro rate</a><a class="btn btn-ghost" href="/membership/">See what each plan includes</a></div></div>
 <div class="stack"><h2>Single courses.</h2><div class="tablebox"><table class="compare rates"><caption>Price for each course.</caption><thead><tr><th scope="col">Course</th><th scope="col">Public</th><th scope="col" class="col-pick">Pro</th></tr></thead><tbody><tr><th scope="row">90-hour workshop</th><td>$1,195</td><td class="col-pick"><span class="val">$717</span></td></tr><tr><th scope="row">50-hour workshop</th><td>$795</td><td class="col-pick"><span class="val">$477</span></td></tr><tr><th scope="row">35-hour Practitioner, online</th><td>$329</td><td class="col-pick"><span class="val">$197.40</span></td></tr><tr><th scope="row">20-hour Fundamentals, online</th><td>$219</td><td class="col-pick"><span class="val">$131.40</span></td></tr><tr><th scope="row">Online recertification, 90-hour</th><td>$179</td><td class="col-pick"><span class="val">$107.40</span></td></tr><tr><th scope="row">Online recertification, 50-hour</th><td>$119</td><td class="col-pick"><span class="val">$71.40</span></td></tr></tbody></table></div>
 <div class="actions"><a class="btn btn-ghost" href="/join/?interest=90-hour&amp;rate=pro">Request a seat at the pro rate</a></div></div>
+</div></section>
+<section><div class="wrap narrow">
+<div class="card" id="signedin" hidden><h2 style="font-size:1.5rem">Your info.</h2>
+<p id="who-name-row" hidden><strong>Name</strong><br><span id="who-name"></span></p>
+<p><strong>Email</strong><br><span id="who"></span></p>
+<p><strong>Status</strong><br>Approved pro</p>
+<p><button class="btn btn-ghost" type="button" id="signout">Sign out</button></p></div>
 </div></section>
 <section class="bg-lav"><div class="wrap narrow stack">
 <h2>Pro guidelines.</h2>
