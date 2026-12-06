@@ -33,6 +33,8 @@
 </div></section>
 <section style="padding-top:16px"><div class="wrap narrow stack-lg">
 <form class="f" name="join" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="company-site"><input type="hidden" name="form-name" value="join"><p class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="company-site" tabindex="-1" autocomplete="off"></label></p>
+<input type="hidden" id="rate" name="rate" value="public">
+<p id="ratenote" class="fine" hidden><strong>Pro rate requested.</strong> We will confirm your pro status before you pay.</p>
 <div><label for="first">First name</label><input id="first" name="first-name" type="text" autocomplete="given-name" required></div>
 <div><label for="email">Email <span class="hint">So we can tell you when the doors open.</span></label><input id="email" name="email" type="email" autocomplete="email" required></div>
 <div><label for="interest">What are you after?</label><select id="interest" name="interest" required><option value="">Choose one</option><option value="trailhead">Trailhead membership, $7 a month</option><option value="basecamp">Basecamp membership, $15 a month</option><option value="ridgeline">Ridgeline membership, $35 a month</option><option value="summit">Summit membership, $75 a month</option><option value="not-sure">Not sure yet. Help me choose.</option><option value="90-hour">A seat in a 90-hour workshop</option><option value="50-hour">A seat in a 50-hour workshop</option><option value="wfa20">20-hour Fundamentals, online</option><option value="wfa35">35-hour Practitioner, online</option><option value="recert-online">Online recertification</option><option value="recert-workshop">Recertification at a workshop</option><option value="collapse">Collapse</option></select></div>
@@ -47,18 +49,19 @@
 </form>
 <ul class="ticks"><li>No payment now</li><li>First access when the doors open</li><li>Full terms shown before you pay</li></ul>
 </div></section>
-<script>(function(){var p=new URLSearchParams(location.search).get('interest');if(!p)return;var s=document.getElementById('interest');if(!s)return;for(var i=0;i<s.options.length;i++){if(s.options[i].value===p){s.selectedIndex=i;break;}}})();</script>
+<script>(function(){var q=new URLSearchParams(location.search);var r=q.get('rate'),h=document.getElementById('rate'),n=document.getElementById('ratenote');if(r==='pro'&&h){h.value='pro';if(n)n.hidden=false;}var p=q.get('interest');if(!p)return;var s=document.getElementById('interest');if(!s)return;for(var i=0;i<s.options.length;i++){if(s.options[i].value===p){s.selectedIndex=i;break;}}})();</script>
 </main>
 <footer class="site-foot"><div class="wrap">
 <div class="cols">
 <div><b>Slipstream Wilderness First Aid</b><p>Good training for bad days. Teaching since 1990. Based in Victoria, British Columbia.</p></div>
 <div><b>Train</b><ul><li><a href="/membership/">Membership</a></li><li><a href="/courses/">Courses</a></li><li><a href="/courses/recertification/">Recertify</a></li><li><a href="/teams/">Teams</a></li><li><a href="/collapse/">Collapse</a></li></ul></div>
-<div><b>Slipstream</b><ul><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/join/">Join the waitlist</a></li><li><a href="/privacy/">Privacy</a></li></ul></div>
+<div><b>Slipstream</b><ul><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/join/">Join the waitlist</a></li><li><a href="/pro/">Pro program</a></li><li><a href="/privacy/">Privacy</a></li></ul></div>
 <div><b>Say hello</b><ul><li>Toll free 1-800-760-3188</li><li>Local 1-250-388-0633</li><li>info@wildernessfirstaid.ca</li></ul></div>
 </div>
 <p class="legal">All prices are in Canadian dollars, plus applicable taxes. Founding membership details may change before sign-up opens. You will always see the full terms before you pay. &copy; 2026 Slipstream Wilderness First Aid.</p>
 </div></footer>
 
 
+<script>(function(){var h=location.hash||'';if(/(invite_token|recovery_token|confirmation_token|email_change_token|access_token)=/.test(h)&&location.pathname.replace(/\/+$/,'')!=='/pro/login'){location.replace('/pro/login/'+h);}})();</script>
 </body>
 </html>
