@@ -28,16 +28,18 @@
 </div></header>
 <main id="main">
 <section class="page-hero"><div class="wrap narrow stack">
-<p class="eyebrow">In-person courses</p><h1>Join the waitlist.</h1>
+<p class="eyebrow">Upcoming in-person courses</p><h1>Join the waitlist.</h1>
 <p class="lead">Seats in each workshop are limited. People on the list hear first when a date opens. No payment now.</p>
 </div></section>
 <section style="padding-top:16px"><div class="wrap narrow stack-lg">
 <form class="f" name="waitlist" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="company-site"><input type="hidden" name="form-name" value="waitlist"><p class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="company-site" tabindex="-1" autocomplete="off"></label></p>
+<input type="hidden" id="w-rate" name="rate" value="public">
+<p id="w-ratenote" class="fine" hidden><strong>Pro rate requested.</strong> We will confirm your pro status before you pay.</p>
 <div><label for="w-first">First name</label><input id="w-first" name="first-name" type="text" autocomplete="given-name" required></div>
 <div><label for="w-email">Email</label><input id="w-email" name="email" type="email" autocomplete="email" required></div>
 <div><label for="w-course">Which course?</label><select id="w-course" name="course" required><option value="">Choose one</option><option value="90-hour">90-Hour Wilderness First Aid, in person</option><option value="50-hour">50-Hour Wilderness First Aid, in person</option><option value="not-sure">Not sure yet. Help me choose.</option></select></div>
 <div><label for="w-where">Where and when suits you? <span class="hint">Optional. A town, a month, or a date from the course page.</span></label><input id="w-where" name="where-when" type="text" placeholder="For example, Victoria in April"></div>
-<div><label for="role">What do you do outside?</label><select id="role" name="role"><option value="">Choose one</option><option>Sea kayak guide</option><option>Mountain guide</option><option>Hiking guide</option><option>Other guide or instructor</option><option>Park or agency staff</option><option>Field scientist or researcher</option><option>Search and rescue</option><option>Outdoor educator</option><option>I play outside for fun</option><option>Something else</option></select></div>
+<div><label for="role">What do you do in the outdoors?</label><select id="role" name="role"><option value="">Choose one</option><option>Sea kayak guide</option><option>Mountain guide</option><option>Hiking guide</option><option>Other guide or instructor</option><option>Park or agency staff</option><option>Field scientist or researcher</option><option>Search and rescue</option><option>Outdoor educator</option><option>Recreationist</option><option>Something else</option></select></div>
 <div><label for="w-member">Are you a member? <span class="hint">Optional.</span></label><select id="w-member" name="member"><option>Not yet</option><option>Shoreline</option><option>Basecamp</option><option>Backcountry</option><option>Expedition</option></select></div>
 <div><label class="check"><input type="checkbox" name="news" value="yes"><span>Yes, also email me Slipstream news and course dates. I can unsubscribe at any time.</span></label></div>
 <p class="fine">We will use your details to tell you when a seat opens. We do not sell or share your details. <a href="/privacy/">Read the privacy notice</a>.<br>Slipstream Wilderness First Aid, Victoria, BC. info@wildernessfirstaid.ca. 1-800-760-3188.</p>
@@ -45,14 +47,14 @@
 </form>
 <p class="fine">Waiting for Collapse? <a href="/collapse/#waitlist">Join the Collapse waitlist</a>.</p>
 </div></section>
-<script>(function(){var c=new URLSearchParams(location.search).get('course');var s=document.getElementById('w-course');if(!c||!s)return;for(var i=0;i<s.options.length;i++){if(s.options[i].value===c){s.value=c;break;}}})();</script>
+<script>(function(){var q=new URLSearchParams(location.search);var c=q.get('course'),r=q.get('rate');var s=document.getElementById('w-course');if(c&&s){for(var i=0;i<s.options.length;i++){if(s.options[i].value===c){s.value=c;break;}}}var h=document.getElementById('w-rate'),n=document.getElementById('w-ratenote');if(r==='pro'&&h){h.value='pro';if(n)n.hidden=false;}})();</script>
 </main>
 <footer class="site-foot"><div class="wrap">
 <div class="cols">
 <div><b>Slipstream Wilderness First Aid</b><p>Wilderness first aid that sticks to your head. Trusted since 1990. Based in Victoria, British Columbia.</p></div>
 <div><b>Train</b><ul><li><a href="/membership/">Membership</a></li><li><a href="/courses/">Courses</a></li><li><a href="/courses/recertification/">Recertify</a></li><li><a href="/teams/">Teams</a></li><li><a href="/collapse/">Collapse</a></li><li><a href="https://campus.wildernessfirstaid.ca/" rel="noopener">Online Campus</a></li></ul></div>
 <div><b>Slipstream</b><ul><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/join/">Become a member</a></li><li><a href="/waitlist/">Course waitlist</a></li><li><a href="/collapse/#waitlist">Collapse waitlist</a></li><li><a href="/pro/">Pro program</a></li><li><a href="/privacy/">Privacy</a></li></ul></div>
-<div><b>Say hello</b><ul><li>Toll free 1-800-760-3188</li><li>Local 1-250-388-0633</li><li>info@wildernessfirstaid.ca</li></ul></div>
+<div><b>Call or email</b><ul><li>Toll free 1-800-760-3188</li><li>Local 1-250-388-0633</li><li>info@wildernessfirstaid.ca</li></ul></div>
 </div>
 <p class="legal">All prices are in Canadian dollars, plus applicable taxes. Membership details may change. You will always see the full terms before you pay. &copy; 2026 Slipstream Wilderness First Aid.</p>
 </div></footer>
