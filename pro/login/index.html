@@ -18,7 +18,7 @@
 <link rel="stylesheet" href="/assets/styles.css">
 
 </head>
-<body data-pro-page="login">
+<body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head"><div class="wrap">
 <a class="brand" href="/" aria-label="Slipstream Wilderness First Aid, home"><span class="name">Slipstream<i aria-hidden="true">.</i></span><small>Wilderness First Aid</small></a>
@@ -29,35 +29,12 @@
 <main id="main">
 <section class="page-hero"><div class="wrap narrow stack">
 <p class="eyebrow">Pro Purchase Program</p><h1>Pro sign in.</h1>
-<p class="lead">For approved pros. Not a pro yet? <a href="/pro/">Apply here</a>.</p>
+<p class="lead">Sign in is coming soon. For now, pro pricing is open to view.</p>
+<div class="actions"><a class="btn btn-primary" href="/pro/rates/">See pro pricing</a><a class="btn btn-ghost" href="/pro/">Apply for pro pricing</a></div>
 </div></section>
 <section style="padding-top:16px"><div class="wrap narrow stack">
-<p id="auth-msg" class="note" role="status" aria-live="polite" hidden></p>
-<p id="panel-loading">Checking your sign in.</p>
-<noscript><p class="note err">Pro sign in needs JavaScript. Please turn it on, or call 1-800-760-3188.</p></noscript>
-<form class="f" id="panel-login" hidden>
-<div><label for="l-email">Email</label><input id="l-email" name="email" type="email" autocomplete="username" required></div>
-<div><label for="l-pass">Password</label><input id="l-pass" name="password" type="password" autocomplete="current-password" required></div>
-<button class="btn btn-primary btn-block" type="submit">Sign in</button>
-<p><button class="linkbtn" type="button" id="to-recover">Forgot your password?</button></p>
-</form>
-<form class="f" id="panel-recover" hidden>
-<div><label for="r-email">Email <span class="hint">We will send you a link to choose a new password.</span></label><input id="r-email" name="email" type="email" autocomplete="username" required></div>
-<button class="btn btn-primary btn-block" type="submit">Email me a reset link</button>
-<p><button class="linkbtn" type="button" id="to-login">Back to sign in</button></p>
-</form>
-<form class="f" id="panel-invite" hidden>
-<p><strong>Welcome to the pro program.</strong> Choose a password to finish.</p>
-<div><label for="i-pass">Password</label><input id="i-pass" name="password" type="password" autocomplete="new-password" minlength="8" required></div><div><label for="i-pass2">Type it again</label><input id="i-pass2" name="confirm" type="password" autocomplete="new-password" minlength="8" required></div>
-<button class="btn btn-primary btn-block" type="submit">Create my pro account</button>
-</form>
-<form class="f" id="panel-reset" hidden>
-<p><strong>Choose a new password.</strong></p>
-<div><label for="n-pass">New password</label><input id="n-pass" name="password" type="password" autocomplete="new-password" minlength="8" required></div><div><label for="n-pass2">Type it again</label><input id="n-pass2" name="confirm" type="password" autocomplete="new-password" minlength="8" required></div>
-<button class="btn btn-primary btn-block" type="submit">Save my new password</button>
-</form>
-<p id="signedin" class="fine" hidden>Signed in as <span id="who"></span>. <button class="linkbtn" type="button" id="signout">Sign out</button></p>
-<p class="fine">Trouble signing in? Call 1-800-760-3188 or email info@wildernessfirstaid.ca.</p>
+<div class="card"><p class="eyebrow">Placeholder</p><h2 style="font-size:1.5rem">Sign in will go here.</h2><p>Approved pros will sign in with an email and a password. We will email you when it is ready.</p></div>
+<p class="fine">Questions? Call 1-800-760-3188 or email info@wildernessfirstaid.ca.</p>
 </div></section>
 </main>
 <footer class="site-foot"><div class="wrap">
@@ -71,6 +48,6 @@
 </div></footer>
 
 
-<script src="/assets/pro-auth.js" defer></script>
+<script>(function(){var h=location.hash||'';if(/(invite_token|recovery_token|confirmation_token|email_change_token|access_token)=/.test(h)&&location.pathname.replace(/\/+$/,'')!=='/pro/login'){location.replace('/pro/login/'+h);}})();</script>
 </body>
 </html>

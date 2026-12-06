@@ -18,7 +18,7 @@
 <link rel="stylesheet" href="/assets/styles.css">
 
 </head>
-<body data-pro-page="rates">
+<body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head"><div class="wrap">
 <a class="brand" href="/" aria-label="Slipstream Wilderness First Aid, home"><span class="name">Slipstream<i aria-hidden="true">.</i></span><small>Wilderness First Aid</small></a>
@@ -38,13 +38,7 @@
 <div class="stack"><h2>Single courses.</h2><div class="tablebox"><table class="compare rates"><caption>Price for each course.</caption><thead><tr><th scope="col">Course</th><th scope="col">Public</th><th scope="col" class="col-pick">Pro</th></tr></thead><tbody><tr><th scope="row">90-hour workshop</th><td>$1,195</td><td class="col-pick"><span class="val">$717</span></td></tr><tr><th scope="row">50-hour workshop</th><td>$795</td><td class="col-pick"><span class="val">$477</span></td></tr><tr><th scope="row">35-hour Practitioner, online</th><td>$329</td><td class="col-pick"><span class="val">$197.40</span></td></tr><tr><th scope="row">20-hour Fundamentals, online</th><td>$219</td><td class="col-pick"><span class="val">$131.40</span></td></tr><tr><th scope="row">Online recertification, 90-hour</th><td>$179</td><td class="col-pick"><span class="val">$107.40</span></td></tr><tr><th scope="row">Online recertification, 50-hour</th><td>$119</td><td class="col-pick"><span class="val">$71.40</span></td></tr></tbody></table></div>
 <div class="actions"><a class="btn btn-ghost" href="/join/?interest=90-hour&amp;rate=pro">Request a seat at the pro rate</a></div></div>
 </div></section>
-<section><div class="wrap narrow">
-<div class="card" id="signedin" hidden><h2 style="font-size:1.5rem">Your info.</h2>
-<p id="who-name-row" hidden><strong>Name</strong><br><span id="who-name"></span></p>
-<p><strong>Email</strong><br><span id="who"></span></p>
-<p><strong>Status</strong><br>Approved pro</p>
-<p><button class="btn btn-ghost" type="button" id="signout">Sign out</button></p></div>
-</div></section>
+
 <section class="bg-cream"><div class="wrap narrow stack">
 <p class="eyebrow">Pro perk</p><h2>Friends and family.</h2>
 <p class="lead">Twice a year, you can give a friend or family member their first three months of membership free.</p>
@@ -71,6 +65,6 @@
 </div></footer>
 
 
-<script src="/assets/pro-auth.js" defer></script>
+<script>(function(){var h=location.hash||'';if(/(invite_token|recovery_token|confirmation_token|email_change_token|access_token)=/.test(h)&&location.pathname.replace(/\/+$/,'')!=='/pro/login'){location.replace('/pro/login/'+h);}})();</script>
 </body>
 </html>
