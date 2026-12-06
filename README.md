@@ -26,3 +26,4 @@ Static site published through Netlify. No build step. Publish directory: reposit
 - Pro prices on `pro/rates/` are the public prices less 40% (Essential WFA and single courses), 45% (Advanced WFA), and 50% (Expedition).
 - `membership/compare/` is the plan comparison page. `compare/` compares membership with a single course.
 - The stylesheet link carries a version (`styles.css?v=...`). Change the version whenever `assets/styles.css` changes, so browsers load the new file.
+- The membership explainer video is in `assets/video/` (video, poster image, and captions). The file names carry a version (`v1`). Use a new version number when the video changes.
