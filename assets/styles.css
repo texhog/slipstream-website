@@ -115,7 +115,7 @@ table.compare{border-collapse:collapse;width:100%;min-width:680px;font-size:.95r
 .compare .col-pick{background:#FFF4EA}
 .yes{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--grape2);color:#fff}
 .yes svg{width:16px;height:16px}
-.no{color:#7A6F8C;font-weight:700}
+.no{color:#655A78;font-weight:700}
 .val{font-weight:600;color:var(--grape)}
 
 /* Lists, steps, facts */
@@ -146,6 +146,8 @@ table.compare{border-collapse:collapse;width:100%;min-width:680px;font-size:.95r
 .pricebox .rows li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid rgba(255,255,255,.18)}
 .pricebox .rows b{color:#fff}
 .pricebox a.sm{color:var(--orange2)}
+.pricebox .ticks li{color:#fff}.pricebox .ticks li::before{background-color:var(--orange)}
+@media(max-width:859px){.split.price-first>.pricebox{order:-1}}
 .fit{display:grid;gap:14px}
 @media(min-width:760px){.fit{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .fit a{display:flex;flex-direction:column;gap:6px;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px;color:var(--ink)}
