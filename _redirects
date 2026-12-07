@@ -4,3 +4,7 @@
 # /pro/rates    /pro/login/         401!
 # /pro/rates/*  /pro/rates/:splat   200!  Role=pro
 # /pro/rates/*  /pro/login/         401!
+
+# The plan comparison page is now the membership page.
+/membership/compare    /membership/   301
+/membership/compare/*  /membership/   301
