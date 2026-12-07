@@ -78,7 +78,7 @@ section{padding:40px 0}
 .card .more{margin-top:auto;padding-top:6px}
 .icon{width:46px;height:46px;border-radius:14px;background:var(--lav);display:grid;place-items:center;color:var(--grape2)}
 .icon svg{width:24px;height:24px}
-.chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0;justify-content:center}
+.chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0}
 .chips li{border:1.5px solid var(--grape);color:var(--grape);border-radius:999px;padding:8px 16px;font-weight:500;font-size:.95rem;background:#fff}
 
 /* Plans */
@@ -289,4 +289,5 @@ section:not([class])+section:not([class]){padding-top:0}
 .bg-grape .hero-name{color:#fff}
 .hero-sub{display:block;margin-top:8px;font-weight:600;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--grape2)}
 .bg-grape .hero-sub{color:var(--orange2)}
-.page-hero>.wrap.narrow{max-width:1080px}.page-hero>.wrap.narrow>*{max-width:720px}.page-hero>.wrap.narrow>.hero-name{max-width:none}
+.wrap.narrow{max-width:1080px}.wrap.narrow>*{max-width:720px}.wrap.narrow>.hero-name{max-width:none}.wrap.narrow>.figure{max-width:420px}
+.bg-lav+.bg-lav,.bg-cream+.bg-cream{padding-top:0}
