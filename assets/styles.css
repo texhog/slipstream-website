@@ -222,3 +222,9 @@ form.f{display:grid;gap:18px;background:#fff;border:1px solid var(--line);border
 .blocks li+li::before{content:"+";position:absolute;top:-29px;left:50%;transform:translateX(-50%);font-family:var(--head);font-weight:700;font-size:1.6rem;line-height:1;color:var(--grape2)}
 .blocks .inp{display:table;margin:8px auto 2px;font-style:normal;font-family:var(--head);font-weight:700;font-size:.78rem;letter-spacing:.09em;text-transform:uppercase;padding:5px 13px;border-radius:999px;background:var(--grape);color:#fff}
 .blocks .b4 .inp{background:var(--orange);color:var(--grape)}
+
+/* Coming soon column */
+.compare .col-soon{background:#F1F0F3;color:#8B8696}
+.compare .col-soon .val,.compare th.col-soon{color:#8B8696}
+.compare .col-soon .yes{background:#B9B5C2;color:#fff}
+.compare .col-soon small{color:#8B8696}
