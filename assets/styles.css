@@ -289,3 +289,4 @@ section:not([class])+section:not([class]){padding-top:0}
 .bg-grape .hero-name{color:#fff}
 .hero-sub{display:block;margin-top:8px;font-weight:600;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--grape2)}
 .bg-grape .hero-sub{color:var(--orange2)}
+.page-hero>.wrap.narrow{max-width:1080px}.page-hero>.wrap.narrow>*{max-width:720px}.page-hero>.wrap.narrow>.hero-name{max-width:none}
