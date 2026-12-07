@@ -291,3 +291,6 @@ section:not([class])+section:not([class]){padding-top:0}
 .bg-grape .hero-sub{color:var(--orange2)}
 .wrap.narrow{max-width:1080px}.wrap.narrow>*{max-width:720px}.wrap.narrow>.hero-name{max-width:none}.wrap.narrow>.figure{max-width:420px}
 .bg-lav+.bg-lav,.bg-cream+.bg-cream{padding-top:0}
+.site-foot .logo-full{border:3px solid var(--orange);box-shadow:0 0 0 3px var(--grape),0 0 0 4.5px #FFF6EA;margin:5px 5px 18px}
+.site-foot .lf-band{border-top:2px solid var(--grape)}
+.site-foot .lf-band span+span{border-left:2px solid var(--grape)}
