@@ -285,3 +285,5 @@ section:not([class])+section:not([class]){padding-top:0}
 .bg-grape[class*="tx-"]::before{content:"";position:absolute;inset:0;opacity:.8;pointer-events:none;filter:brightness(0) invert(1)}
 .bg-grape.tx-waves::before{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='520' viewBox='0 0 900 520' fill='none' stroke='%235B2A86' stroke-opacity='.16' stroke-width='1.5'%3E%3Cpath d='M-20 420c120-70 210-10 320-60s170-150 300-140 210 90 320 40'/%3E%3Cpath d='M-20 360c110-80 220-20 330-70s160-140 290-130 220 80 320 30'/%3E%3Cpath d='M-20 300c100-90 230-30 340-80s150-130 280-120 230 70 320 20'/%3E%3Cpath d='M-20 240c90-100 240-40 350-90s140-120 270-110 240 60 320 10'/%3E%3Cpath d='M-20 180c80-110 250-50 360-100s130-110 260-100 250 50 320 0'/%3E%3Cpath d='M-20 480c130-60 200 0 310-50s180-160 310-150 200 100 320 50'/%3E%3C/svg%3E") center/cover no-repeat}
 .hero-name{font-family:var(--head);font-weight:700;font-size:clamp(1.15rem,2.4vw,1.5rem);line-height:1.2;color:var(--grape);margin:0}
+
+.bg-grape .hero-name{color:#fff}
