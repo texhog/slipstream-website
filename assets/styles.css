@@ -239,6 +239,7 @@ form.f{display:grid;gap:18px;background:#fff;border:1px solid var(--line);border
 .gallery figcaption,.figure figcaption{font-size:.85rem;color:var(--muted);margin-top:6px}
 @media(min-width:760px){.gallery{grid-template-columns:repeat(4,minmax(0,1fr))}.gallery.g3p{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .figure{max-width:420px}
-.gallery{max-width:860px}
+.gallery .photo{aspect-ratio:1/1}
+.gallery.g3p .photo{aspect-ratio:3/2}
 .center .figure{margin-left:auto;margin-right:auto}
 .bg-grape .figure{margin-top:10px}
