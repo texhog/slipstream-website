@@ -121,7 +121,7 @@ table.rates{min-width:0}.rates tbody th{min-width:0}.rates td,.rates th{padding:
 
 /* Lists, steps, facts */
 .facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;list-style:none;margin:0;padding:0}
-@media(min-width:760px){.facts{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:760px){.facts{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}}
 .facts li{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}
 .facts b{display:block;font-family:var(--head);font-size:1.35rem;color:var(--grape);line-height:1.1}
 .facts span{font-size:.88rem;color:var(--muted)}
