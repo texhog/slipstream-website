@@ -240,3 +240,5 @@ form.f{display:grid;gap:18px;background:#fff;border:1px solid var(--line);border
 @media(min-width:760px){.gallery{grid-template-columns:repeat(4,minmax(0,1fr))}.gallery.g3p{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .figure{max-width:420px}
 .gallery{max-width:860px}
+.center .figure{margin-left:auto;margin-right:auto}
+.bg-grape .figure{margin-top:10px}
