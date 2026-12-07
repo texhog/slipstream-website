@@ -253,3 +253,21 @@ section:not([class])+section:not([class]){padding-top:0}
 .brand-text b{font-family:var(--head);font-weight:600;font-size:.98rem;line-height:1.12;letter-spacing:0;color:var(--grape)}
 .brand .brand-text small{margin-top:3px;font-family:var(--head);font-weight:600;font-size:.6rem;letter-spacing:.22em;color:#B4530A}
 @media(max-width:420px){.brand-script{height:38px}.brand-text b{font-size:.86rem}}
+
+/* Full logo: lockup in a border with an icon band (G1) */
+.logo-full{width:100%;max-width:400px;border:3px solid var(--grape);border-radius:22px;overflow:hidden;background:#FFF6EA}
+.lf-top{display:flex;align-items:center;gap:14px;padding:18px 20px 16px}
+.lf-top img{width:54%;height:auto;display:block}
+.lf-text{display:flex;flex-direction:column;border-left:3px solid var(--orange);padding-left:13px}
+.lf-text b{font-family:var(--head);font-weight:600;font-size:1.12rem;line-height:1.12;color:var(--grape)}
+.lf-text small{margin-top:4px;font-family:var(--head);font-weight:600;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:#B4530A}
+.lf-band{display:grid;grid-template-columns:repeat(4,1fr);border-top:3px solid var(--grape)}
+.lf-band span{display:flex;justify-content:center;padding:12px 0}
+.lf-band span+span{border-left:3px solid var(--grape)}
+.lf-band svg{width:44px;height:44px;fill:none;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}
+.lf-g svg{stroke:var(--grape)}.lf-o svg{stroke:var(--orange)}
+.center .logo-full{margin-left:auto;margin-right:auto}
+@media(max-width:420px){.lf-text b{font-size:.98rem}.lf-band svg{width:36px;height:36px}}
+.site-foot .logo-full{max-width:300px;margin-bottom:14px}
+.site-foot .lf-text b{display:inline;margin:0;color:var(--grape);font-size:.95rem}
+.site-foot .lf-band svg{width:34px;height:34px}
