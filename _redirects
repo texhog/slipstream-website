@@ -1,9 +1,10 @@
-# The pro pricing page is OPEN for now, at the owner's request.
-# To restrict it again, restore the four rules below (remove the leading # on each).
-# /pro/rates    /pro/rates/         200!  Role=pro
-# /pro/rates    /pro/login/         401!
-# /pro/rates/*  /pro/rates/:splat   200!  Role=pro
-# /pro/rates/*  /pro/login/         401!
+# The pro pricing page is HIDDEN, at the owner's request (6 December 2026).
+# Only a signed-in visitor with the pro role can open it. Everyone else is sent to the pro sign-in page.
+# To open it to everyone again, put a # in front of each of the four rules below.
+/pro/rates    /pro/rates/         200!  Role=pro
+/pro/rates    /pro/login/         401!
+/pro/rates/*  /pro/rates/:splat   200!  Role=pro
+/pro/rates/*  /pro/login/         401!
 
 # The plan comparison page is now the membership page.
 /membership/compare    /membership/   301
