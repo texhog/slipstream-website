@@ -296,3 +296,5 @@ section:not([class])+section:not([class]){padding-top:0}
 .site-foot .lf-band span+span{border-left:2px solid var(--grape)}
 .pop{display:block;width:max-content;margin:0 auto 6px;background:var(--orange);color:var(--grape);font-family:var(--head);font-weight:600;font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:999px;white-space:nowrap}
 .pop.soon{background:#fff;color:var(--muted);border:1px solid #CFC8DA}
+.faq .faq-group{margin:26px 0 4px;padding:6px 12px;border-radius:8px;background:var(--grape);color:#fff;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;width:max-content;max-width:100%}
+.faq .faq-group:first-child{margin-top:0}
