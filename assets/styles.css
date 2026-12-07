@@ -287,3 +287,5 @@ section:not([class])+section:not([class]){padding-top:0}
 .hero-name{font-family:var(--head);font-weight:700;font-size:clamp(1.15rem,2.4vw,1.5rem);line-height:1.2;color:var(--grape);margin:0}
 
 .bg-grape .hero-name{color:#fff}
+.hero-sub{display:block;margin-top:8px;font-weight:600;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--grape2)}
+.bg-grape .hero-sub{color:var(--orange2)}
