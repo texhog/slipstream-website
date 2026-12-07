@@ -247,12 +247,12 @@ section:not([class])+section:not([class]){padding-top:0}
 .bg-grape .figure{margin-top:10px}
 
 /* Logo: script wordmark with name lockup (Modern 3A) */
-.brand{flex-direction:row;align-items:center;gap:12px}
-.brand-script{height:46px;width:auto;display:block}
+.brand{flex-direction:row;align-items:center;gap:10px}
+.brand-script{height:56px;width:auto;display:block}
 .brand-text{display:flex;flex-direction:column;border-left:3px solid var(--orange);padding-left:12px;border-radius:2px}
-.brand-text b{font-family:var(--head);font-weight:600;font-size:.98rem;line-height:1.12;letter-spacing:0;color:var(--grape)}
-.brand .brand-text small{margin-top:3px;font-family:var(--head);font-weight:600;font-size:.6rem;letter-spacing:.22em;color:#B4530A}
-@media(max-width:420px){.brand-script{height:38px}.brand-text b{font-size:.86rem}}
+.brand-text b{font-family:var(--head);font-weight:600;font-size:.82rem;line-height:1.12;letter-spacing:0;color:var(--grape)}
+.brand .brand-text small{margin-top:3px;font-family:var(--head);font-weight:600;font-size:.52rem;letter-spacing:.22em;color:#B4530A}
+@media(max-width:420px){.brand-script{height:46px}.brand-text b{font-size:.74rem}}
 
 /* Full logo: lockup in a border with an icon band (G1) */
 .logo-full{width:100%;max-width:400px;border:3px solid var(--grape);border-radius:22px;overflow:hidden;background:#FFF6EA}
