@@ -30,7 +30,7 @@
 <section class="page-hero"><div class="wrap stack">
 <p class="eyebrow">Pro Purchase Program</p><h1>Pro pricing for people who work in the outdoors.</h1>
 <p class="lead">You look after people in the outdoors. We reduce your training costs. Apply once. It takes two minutes.</p>
-<div class="actions"><a class="btn btn-ghost" href="/pro/login/">Already a pro? Sign in</a></div>
+<div class="actions"><a class="btn btn-primary" href="#apply">Not in the Pro Purchase Program? Apply below</a><a class="btn btn-ghost" href="/pro/login/">Already a pro? Sign in</a></div>
 <figure class="figure"><img class="photo sq" src="/assets/photos/snow-carry.jpg" alt="A team carrying a patient on a stretcher through deep snow" width="1600" height="1200" loading="lazy"></figure>
 </div></section>
 <section style="padding-top:24px"><div class="wrap split">
@@ -41,7 +41,7 @@
 <ol class="steps" style="grid-template-columns:1fr"><li><b>Apply.</b><span>Tell us about your work.</span></li><li><b>We check.</b><span>We may ask for proof, like a member number or a work email.</span></li><li><b>You get your pro pricing.</b><span>We email you once you are approved.</span></li></ol></div>
 <p class="fine">Pro pricing is by application. It is for your own training. A pro account lasts one year, then you renew.</p>
 </div>
-<form class="f" name="pro-application" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="company-site"><input type="hidden" name="form-name" value="pro-application"><p class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="company-site" tabindex="-1" autocomplete="off"></label></p>
+<form class="f" id="apply" name="pro-application" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="company-site"><input type="hidden" name="form-name" value="pro-application"><p class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="company-site" tabindex="-1" autocomplete="off"></label></p>
 <div><label for="p-name">Your name</label><input id="p-name" name="name" type="text" autocomplete="name" required></div>
 <div><label for="p-email">Email <span class="hint">A work email helps us check faster.</span></label><input id="p-email" name="email" type="email" autocomplete="email" required></div>
 <div><label for="p-role">What do you do?</label><select id="p-role" name="role" required><option value="">Choose one</option><option>Guide</option><option>First responder</option><option>Search and rescue</option><option>Ski patrol</option><option>Bike patrol</option><option>Coast Guard</option><option>Parks Canada</option><option>Military</option><option>Scouts or Girl Guides leader</option><option>Scientist with significant field work</option></select></div>
