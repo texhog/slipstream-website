@@ -238,4 +238,5 @@ form.f{display:grid;gap:18px;background:#fff;border:1px solid var(--line);border
 .gallery figure,.figure{margin:0}
 .gallery figcaption,.figure figcaption{font-size:.85rem;color:var(--muted);margin-top:6px}
 @media(min-width:760px){.gallery{grid-template-columns:repeat(4,minmax(0,1fr))}.gallery.g3p{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.hero-photo{margin-top:34px}
+.figure{max-width:420px}
+.gallery{max-width:860px}
